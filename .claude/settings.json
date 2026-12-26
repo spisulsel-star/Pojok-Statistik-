@@ -1,29 +1,4 @@
 {
-  "enabledPlugins": {
-    "ecc@ecc": true,
-    "andrej-karpathy-skills@karpathy-skills": true,
-    "caveman@caveman": true
-  },
-  "extraKnownMarketplaces": {
-    "ecc": {
-      "source": {
-        "source": "git",
-        "url": "https://github.com/affaan-m/ECC.git"
-      }
-    },
-    "karpathy-skills": {
-      "source": {
-        "source": "git",
-        "url": "https://github.com/multica-ai/andrej-karpathy-skills.git"
-      }
-    },
-    "caveman": {
-      "source": {
-        "source": "git",
-        "url": "https://github.com/JuliusBrussee/caveman.git"
-      }
-    }
-  },
   "hooks": {
     "PreToolUse": [
       {
@@ -59,5 +34,37 @@
         ]
       }
     ]
+  },
+  "enabledPlugins": {
+    "ecc@ecc": true,
+    "andrej-karpathy-skills@karpathy-skills": true,
+    "caveman@caveman": true,
+    "humanizer@humanizer": true
+  },
+  "extraKnownMarketplaces": {
+    "ecc": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/affaan-m/ECC.git"
+      }
+    },
+    "karpathy-skills": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/multica-ai/andrej-karpathy-skills.git"
+      }
+    },
+    "caveman": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/JuliusBrussee/caveman.git"
+      }
+    },
+    "humanizer": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/blader/humanizer.git"
+      }
+    }
   }
 }
